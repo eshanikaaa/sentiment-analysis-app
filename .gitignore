@@ -1,0 +1,22 @@
+# Ignore Python virtual environment
+venv/
+
+# Ignore cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore dataset or temporary outputs
+*.csv
+*.txt
+*.bz2
+
+# Ignore model training artifacts
+*.pkl
+
+# Ignore system and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
